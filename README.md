@@ -1,1 +1,1 @@
-# funnel-analysis
+E-commerce Funnel Analysis using Python to analyze customer sessions across browse, add-to-cart, checkout, and purchase stages. The project includes data cleaning, session-level aggregation, funnel conversion and drop-off analysis, session behavior analysis, and revenue performance metrics.
